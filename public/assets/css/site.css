@@ -524,6 +524,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--focus); outline
   .nav a { padding: 12px 4px; border-bottom: 1px solid var(--line); }
   .nav a:last-child { border: 0; }
   .hero h1 { font-size: 32px; line-height: 1.4; }
+  .hero h1 .hero-title-phrase { white-space: nowrap; }
   .hero-figure img { width: 100%; }
   .section { padding-block: 52px; }
   .cases { padding-top: 36px; }
